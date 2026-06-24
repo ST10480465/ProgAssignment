@@ -10,3 +10,15 @@
 "Recipient":"+27718693002",
 "Message":"Hello"
 }
+{
+"MessageID":"6978061263",
+"Hash":"69:0:HELLOHELLO",
+"Recipient":"+27718693002",
+"Message":"Hello"
+}
+{
+  "MessageID": "7689522405",
+  "Hash": "76:0:HELLOHELLO",
+  "Recipient": "+27718693002",
+  "Message": "Hello"
+}
